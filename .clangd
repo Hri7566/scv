@@ -1,0 +1,3 @@
+CompileFlags:
+    Add:
+        - "-I/home/hri7566/source/repos/libdragon/include"
